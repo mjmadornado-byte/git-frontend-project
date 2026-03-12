@@ -1,0 +1,42 @@
+/* Styling the overall page and setting a background color [cite: 248, 251] */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f0f4f8; /* Light grayish-blue background */
+    margin: 0;
+    padding: 20px;
+}
+
+/* Header styling */
+header {
+    background-color: #333;
+    color: white;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+/* Button styling [cite: 248] */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin: 20px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Supplemental Activity: Applying a different background color to the name section  */
+#student-info {
+    background-color: #ffffff; /* White background for contrast */
+    border: 2px solid #333;
+    border-radius: 10px;
+    padding: 15px;
+    width: 50%;
+    margin: 20px auto;
+}
